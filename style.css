@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(1, 145, 143);
+  height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  font-family: Arial, sans-serif;
+}
+.cajita{
+    width: 300px;
+    background-color: rgb(156, 226, 226);
+
+}
